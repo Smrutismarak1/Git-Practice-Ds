@@ -4,4 +4,9 @@ marks = list(students.values())
 
 average = sum(marks) / len(marks)
 
-print("Average marks:", average)
+highest = max(marks)
+lowest = min(marks)
+
+print("Average:", average)
+print("Highest:", highest)
+print("Lowest:", lowest)
