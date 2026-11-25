@@ -1,5 +1,5 @@
 students = {
-    "Rahul": 85,
+    "Rahul": 88,
     "Amit": 72,
     "Priya": 90,
     "Sneha": 65,
