@@ -10,3 +10,5 @@ lowest = min(marks)
 print("Average:", average)
 print("Highest:", highest)
 print("Lowest:", lowest)
+
+
