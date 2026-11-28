@@ -24,7 +24,7 @@ students = {
     "Amit": 72,
     "Priya": 90,
     "Sneha": 65,
-    "Rohan": 80
+    "Rohan": 90
 }
 
 
